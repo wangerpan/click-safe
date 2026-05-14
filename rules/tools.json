@@ -1,0 +1,285 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-05-14",
+  "tools": [
+    {
+      "id": "codex",
+      "name": "OpenAI Codex CLI",
+      "category": "coding",
+      "domains": ["github.com/openai/codex", "npmjs.com/package/@openai/codex"],
+      "download_urls": ["https://www.npmjs.com/package/@openai/codex"],
+      "keywords": ["codex", "openai codex", "codex cli"]
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "category": "coding",
+      "domains": ["github.com/features/copilot", "docs.github.com/en/copilot"],
+      "download_urls": ["https://github.com/features/copilot"],
+      "keywords": ["copilot", "github copilot"]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor Editor",
+      "category": "coding",
+      "domains": ["cursor.com", "cursor.sh"],
+      "download_urls": ["https://cursor.com/downloads", "https://cursor.sh"],
+      "keywords": ["cursor", "cursor editor", "cursor ai"]
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf Editor",
+      "category": "coding",
+      "domains": ["codeium.com/windsurf"],
+      "download_urls": ["https://codeium.com/windsurf/download"],
+      "keywords": ["windsurf", "windsurf editor", "codeium"]
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "category": "coding",
+      "domains": ["docs.anthropic.com/en/docs/claude-code"],
+      "download_urls": ["https://docs.anthropic.com/en/docs/claude-code/overview"],
+      "keywords": ["claude code", "claude cli", "anthropic claude code"]
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "category": "coding",
+      "domains": ["github.com/opencode-ai/opencode", "npmjs.com/package/opencode-ai"],
+      "download_urls": ["https://www.npmjs.com/package/opencode-ai"],
+      "keywords": ["opencode", "opencode ai", "opencode cli"]
+    },
+    {
+      "id": "cline",
+      "name": "Cline (VS Code)",
+      "category": "coding",
+      "domains": ["marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev", "github.com/cline/cline"],
+      "download_urls": ["https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev"],
+      "keywords": ["cline", "claude dev"]
+    },
+    {
+      "id": "aider",
+      "name": "Aider AI",
+      "category": "coding",
+      "domains": ["aider.chat", "github.com/paul-gauthier/aider"],
+      "download_urls": ["https://aider.chat/docs/install.html", "https://github.com/paul-gauthier/aider"],
+      "keywords": ["aider", "aider ai", "aider chat"]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "category": "ai-chat",
+      "domains": ["chatgpt.com", "chat.openai.com"],
+      "download_urls": ["https://chatgpt.com"],
+      "keywords": ["chatgpt", "chat gpt", "openai chat"]
+    },
+    {
+      "id": "claude-ai",
+      "name": "Claude (Anthropic)",
+      "category": "ai-chat",
+      "domains": ["claude.ai"],
+      "download_urls": ["https://claude.ai"],
+      "keywords": ["claude", "claude ai", "anthropic claude"]
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "category": "ai-chat",
+      "domains": ["gemini.google.com"],
+      "download_urls": ["https://gemini.google.com"],
+      "keywords": ["gemini", "google gemini", "bard"]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "category": "ai-chat",
+      "domains": ["deepseek.com", "chat.deepseek.com"],
+      "download_urls": ["https://deepseek.com", "https://chat.deepseek.com"],
+      "keywords": ["deepseek", "deep seek"]
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi (Moonshot)",
+      "category": "ai-chat",
+      "domains": ["kimi.moonshot.cn"],
+      "download_urls": ["https://kimi.moonshot.cn"],
+      "keywords": ["kimi", "kimi ai", "moonshot kimi"]
+    },
+    {
+      "id": "doubao",
+      "name": "豆包 (字节)",
+      "category": "ai-chat",
+      "domains": ["doubao.com", "www.doubao.com"],
+      "download_urls": ["https://www.doubao.com"],
+      "keywords": ["豆包", "doubao", "字节豆包"]
+    },
+    {
+      "id": "tongyi",
+      "name": "通义千问 (阿里)",
+      "category": "ai-chat",
+      "domains": ["tongyi.aliyun.com"],
+      "download_urls": ["https://tongyi.aliyun.com"],
+      "keywords": ["通义千问", "通义", "tongyi", "阿里通义"]
+    },
+    {
+      "id": "wenxin",
+      "name": "文心一言 (百度)",
+      "category": "ai-chat",
+      "domains": ["yiyan.baidu.com"],
+      "download_urls": ["https://yiyan.baidu.com"],
+      "keywords": ["文心一言", "文心", "yiyan", "百度文心"]
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "category": "ai-image",
+      "domains": ["midjourney.com", "docs.midjourney.com"],
+      "download_urls": ["https://www.midjourney.com"],
+      "keywords": ["midjourney", "mid journey"]
+    },
+    {
+      "id": "stable-diffusion",
+      "name": "Stable Diffusion",
+      "category": "ai-image",
+      "domains": ["stability.ai", "github.com/Stability-AI"],
+      "download_urls": ["https://stability.ai", "https://github.com/Stability-AI/stablediffusion"],
+      "keywords": ["stable diffusion", "stability ai"]
+    },
+    {
+      "id": "dalle",
+      "name": "DALL·E",
+      "category": "ai-image",
+      "domains": ["openai.com/dall-e", "labs.openai.com"],
+      "download_urls": ["https://openai.com/dall-e"],
+      "keywords": ["dalle", "dall-e", "dall e", "openai image"]
+    },
+    {
+      "id": "runway",
+      "name": "Runway ML",
+      "category": "ai-video",
+      "domains": ["runwayml.com"],
+      "download_urls": ["https://runwayml.com"],
+      "keywords": ["runway", "runway ml", "runway gen"]
+    },
+    {
+      "id": "sunoml",
+      "name": "Suno AI",
+      "category": "ai-audio",
+      "domains": ["suno.com", "suno.ai"],
+      "download_urls": ["https://suno.com", "https://suno.ai"],
+      "keywords": ["suno", "suno ai", "suno music"]
+    },
+    {
+      "id": "notion-ai",
+      "name": "Notion AI",
+      "category": "ai-productivity",
+      "domains": ["notion.so/product/ai"],
+      "download_urls": ["https://www.notion.so/product/ai"],
+      "keywords": ["notion ai", "notion"]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity AI",
+      "category": "ai-search",
+      "domains": ["perplexity.ai"],
+      "download_urls": ["https://www.perplexity.ai"],
+      "keywords": ["perplexity", "perplexity ai"]
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "category": "coding",
+      "domains": ["ollama.com", "github.com/ollama/ollama"],
+      "download_urls": ["https://ollama.com/download", "https://github.com/ollama/ollama"],
+      "keywords": ["ollama", "ollama ai"]
+    },
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "category": "coding",
+      "domains": ["code.visualstudio.com"],
+      "download_urls": ["https://code.visualstudio.com/download"],
+      "keywords": ["vscode", "vs code", "visual studio code"]
+    },
+    {
+      "id": "jetbrains-ai",
+      "name": "JetBrains AI",
+      "category": "coding",
+      "domains": ["jetbrains.com/ai"],
+      "download_urls": ["https://www.jetbrains.com/ai/"],
+      "keywords": ["jetbrains ai", "jetbrains 人工智能"]
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "category": "coding",
+      "domains": ["replit.com"],
+      "download_urls": ["https://replit.com"],
+      "keywords": ["replit", "replit ai"]
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "category": "coding",
+      "domains": ["lovable.dev"],
+      "download_urls": ["https://lovable.dev"],
+      "keywords": ["lovable", "lovable dev", "gpt engineer"]
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt.new",
+      "category": "coding",
+      "domains": ["bolt.new"],
+      "download_urls": ["https://bolt.new"],
+      "keywords": ["bolt", "bolt new", "stackblitz"]
+    },
+    {
+      "id": "v0",
+      "name": "v0 (Vercel)",
+      "category": "coding",
+      "domains": ["v0.dev"],
+      "download_urls": ["https://v0.dev"],
+      "keywords": ["v0", "v0 dev", "vercel v0"]
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "category": "ai-image",
+      "domains": ["github.com/comfyanonymous/ComfyUI"],
+      "download_urls": ["https://github.com/comfyanonymous/ComfyUI"],
+      "keywords": ["comfyui", "comfy ui"]
+    }
+  ],
+  "known_malicious": [
+    {
+      "domain": "codex-download.com",
+      "target": "codex",
+      "reason": "假冒 Codex 下载站",
+      "reports": 0,
+      "added": "2026-05-12"
+    },
+    {
+      "domain": "chatgpt-free.org",
+      "target": "chatgpt",
+      "reason": "仿冒 ChatGPT 诱导安装",
+      "reports": 0,
+      "added": "2026-05-12"
+    },
+    {
+      "domain": "cursor-pro.com",
+      "target": "cursor",
+      "reason": "仿冒 Cursor 收费下载页",
+      "reports": 0,
+      "added": "2026-05-12"
+    },
+    {
+      "domain": "claude-code.net",
+      "target": "claude-code",
+      "reason": "仿冒 Claude Code 下载站",
+      "reports": 0,
+      "added": "2026-05-12"
+    }
+  ],
+  "risk_keywords": ["破解版", "免费版", "绿色版", "汉化版", "注册机", "激活码", "永久免费"]
+}
